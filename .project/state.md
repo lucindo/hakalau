@@ -26,8 +26,8 @@ Pick from the deferred pool — concurrent rings, hyperspace/warp pattern, Mono 
 - The desktop window opens `--maximize`, never `--fullscreen`; `--width`/`--height` are only the restore size.
 - The icon set stays trimmed — master SVG, `favicon.svg`, apple-touch-icon, `icon-512.png`; no PWA manifest, no maskable variants.
 - Dependabot version-update config (`.github/dependabot.yml`) was removed on purpose; security alerts stay enabled separately — don't re-add the file without asking.
-- Dependabot security PRs are not merged — bump the deps on a local branch and let the bot PR auto-close.
 - TV casting is OS/browser mirroring per `.project/CAST-TO-TV.md` — don't re-research it, and never add the Cast SDK or a custom Web Receiver.
+- Dependency fixes are committed directly on `main`, no branch or PR; Dependabot security PRs are never merged — let the bot PR auto-close.
 
 # hazards
 - `public/audio/bell.wav`: owner's first-party WAV authored as a seamless loop — any re-encode or resample pads the seam and breaks the chain.
